@@ -1,0 +1,43 @@
+{
+  "name": "opencode-claude-code-status",
+  "version": "0.1.0",
+  "description": "Claude Code-inspired status line and activity sidebar for the OpenCode TUI",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/weiguangzhao1990/opencode-claude-code-status.git"
+  },
+  "homepage": "https://github.com/weiguangzhao1990/opencode-claude-code-status#readme",
+  "bugs": {
+    "url": "https://github.com/weiguangzhao1990/opencode-claude-code-status/issues"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "tui",
+    "statusline",
+    "sidebar",
+    "claude-code"
+  ],
+  "exports": {
+    ".": "./index.ts",
+    "./tui": "./tui.ts"
+  },
+  "files": [
+    "index.ts",
+    "tui.ts",
+    "status.tsx",
+    "sidebar.tsx",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "@opencode/plugin": "latest"
+  },
+  "peerDependencies": {
+    "@opentui/core": ">=0.8.0",
+    "@opentui/solid": ">=0.8.0",
+    "solid-js": ">=1.9.0"
+  }
+}
